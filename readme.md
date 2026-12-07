@@ -1,8 +1,5 @@
 # ComplaintLens: Routing and Theme Discovery in Consumer Finance Complaints
 
-Text Mining & Search project, University of Milano-Bicocca, A.Y. 2026/27
-Team: Abdul Sami (data, pre-processing, Task 1) and Fatemeh Baghchei (Task 2) · Instructors: Prof. Marco Viviani, Stefano Molari
-
 Banks receive thousands of written complaints, and each one has to reach the right team. Using about 89,000 real complaints from the US Consumer Financial Protection Bureau (CFPB), we look at two text-mining tasks:
 
 1. **Complaint routing (text classification):** assign each complaint to its financial product.
